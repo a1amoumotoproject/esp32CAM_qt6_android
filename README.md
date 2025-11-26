@@ -1,0 +1,2 @@
+# esp32CAM_qt6_android
+基于esp32cam的wifi传输视频到安卓手机，局域网
